@@ -37,7 +37,7 @@ The Employee Management System is a desktop application built using Python and T
 The application uses SQLite for data storage. The database file `employees.db` is created automatically in the working directory if it does not exist.
 
 ## Author
-Developed by [Your Name].
+Developed by Sandip Gupta.
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
